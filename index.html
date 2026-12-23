@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <style>
+        @layer custom {
+            body {
+                background: linear-gradient(135deg, #ffd6e0 0%, #fff0f5 100%);
+                min-height: 100vh;
+            }
+
+            .card-custom {
+                border: 1px solid #ffd6e0;
+                border-radius: 18px;
+                overflow: hidden;
+                background-color: #ffffff;
+                box-shadow: 0 6px 18px rgba(214, 51, 132, 0.08);
+                transition: transform 0.25s ease, box-shadow 0.25s ease;
+            }
+
+            .card-custom:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 12px 24px rgba(214, 51, 132, 0.16);
+            }
+
+            .card-custom .card-img-top {
+                height: 220px;
+                object-fit: cover;
+            }
+
+            .badge-rosa {
+                background-color: #ffe5ec;
+                color: #c2185b;
+                font-weight: 600;
+                border-radius: 50px;
+                padding: 6px 12px;
+            }
+
+            .btn-rosa {
+                background-color: #e83e8c;
+                color: #ffffff;
+                border-radius: 50px;
+                padding: 6px 18px;
+                border: none;
+            }
+
+            .btn-rosa:hover {
+                background-color: #c2185b;
+                color: #ffffff;
+            }
+        }
+
+        p {
+            color: #e83e8c;
+        }
+
+        .text-muted {
+            color: #c2185b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="bg-white border-bottom py-5 mb-5 text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold" style="color: #c2185b;">Nossa História</h1>
+            <p class="lead text-muted">Um cantinho simples para guardar alguns dos nossos momentos favoritos.</p>
+            <a href="#memorias" class="btn btn-rosa mt-2">Ver momentos</a>
+        </div>
+    </header>
+
+    <main id="memorias" class="container mb-5">
+        <h2 class="text-center mb-4 fw-bold" style="color: #a61e4d;">Nossos Momentos</h2>
+
+        <div class="row row-cols-1 md:row-cols-2 lg:row-cols-3 g-4">
+
+            <div class="col">
+                <div class="card card-custom h-100">
+                    <div class="position-relative">
+                        <img src="p.d3.jfif" class="card-img-top" alt="primeiro 3">
+                        <span class="badge badge-rosa position-absolute top-0 end-0 m-3">
+                            Favorito
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" style="color: #a61e4d;">Nosso primeiro encontro</h5>
+                        <p class="card-text text-muted">
+                            Nosso primeiro encontro com vergonha, paixão e conversas travadas.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center pb-3">
+                        <small class="text-muted">20/07/2026</small>
+                        <a href="primeiro.html" class="btn btn-rosa btn-sm">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card card-custom h-100">
+                    <div class="position-relative">
+                        <img src="c3.jfif" class="card-img-top" alt="calourada">
+                        <span class="badge badge-rosa position-absolute top-0 end-0 m-3">
+                            Memória
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" style="color: #a61e4d;">Um dia inesquecível</h5>
+                        <p class="card-text text-muted">
+                            o dia da calourada, dia inesquecível do primeiro ano e da gente.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center pb-3">
+                        <small class="text-muted">28/08/2026</small>
+                        <a href="inesquecivel.html" class="btn btn-rosa btn-sm">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card card-custom h-100">
+                    <div class="position-relative">
+                        <img src="a1.jfif" class="card-img-top" alt="nossa foto">
+                        <span class="badge badge-rosa position-absolute top-0 end-0 m-3">
+                            Em breve
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" style="color: #a61e4d;">Próxima aventura</h5>
+                        <p class="card-text text-muted">
+                            qual a próxima, amor?
+                        </p>
+                    </div>
+                    <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center pb-3">
+                        <small class="text-muted">Futuro</small>
+                        <a href="proxima.html" class="btn btn-rosa btn-sm">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section id="mensagem" class="container mb-5">
+        <div class="p-4 md:p-5 bg-white rounded-4 shadow-sm text-center">
+            <h3 class="fw-bold" style="color: #a61e4d;">Uma mensagem para você</h3>
+            <p class="text-muted mt-3 mb-0">
+                Minha Maria…
+                Esse texto é para que você saiba que o meu amor por você não diminui, só aumenta. Você me trás a
+                sensação de querer ser melhor e te amar mais e mais. Você me mostrou o que de fato é o amor verdadeiro,
+                você me mostrou que podemos ver o amor nas coisas mais simples que existem. Quando estou longe de você,
+                minha mente não te esquece nem um segundo, você sempre está cmg, no meu pensamento e no meu coração. As
+                vezes eu penso como é possível alguém chegar do nada e ser tão importante, já não sei mais viver sem a
+                tua presença e o teu amor. Você já é uma parte de mim, você já me tem por completo, você é a minha vida!
+                Meu amor, quero também que jamais se esqueça que eu amo e desejo só você, somente você. Cada dia, cada
+                hora, cada minuto, cada segundo meu amor só aumenta e acho que nem cabe tanto amor assim em alguém. Você
+                me trouxe a paz que eu tanto pedia a Deus, você me trouxe uma paciência que nunca tinha visto em mim
+                mesmo, você me trouxe uma nova versão, uma versão que quer ser melhor, e que precisa ser melhor a cada
+                dia.mesmo sabendo que nem se eu juntasse todas as mais belas palavras do mundo eu conseguiria descrever
+                o quanto eu te amo. Eu te amo não só de corpo, mas também de alma. Enquanto muitos por aí só visão o
+                corpo, eu visei sua alegria, seu sorriso, seus olhos, o seu cabelo, eu visei as coisas que poucos
+                valorizam. Ter você como minha namorada, por mais que ainda não oficialmente, já é um privilégio enorme,
+                você desde que chegou faz minha vida muito mais feliz, eu sou mais alegre com você. Você é parte da
+                minha vida, da minha vida trajetória no IF, você é parte de mim, eu amo isso, eu amo o modo q vc me faz
+                feliz. Queria te pedir para que você nunca saia da minha vida, eu tenho muito medo de te perder. EU TE
+                AMO, RAYSSA MARIA NOBRE DA SILVA!💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎💕︎
+            </p>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center text-muted border-top bg-white">
+        <small>2026</small>
+    </footer>
+
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
